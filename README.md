@@ -1,7 +1,4 @@
-Perfect 👌 — this is the **last polish before submission**.
-I’ll give you **clean, professional `requirements.txt` + README.md** (ready to copy).
 
----
 
 # 📄 ✅ 1. `requirements.txt` (FINAL)
 
@@ -18,9 +15,8 @@ openai
 
 ---
 
-# 📄 ✅ 2. `README.md` (PROFESSIONAL FINAL VERSION)
+# 📄 ✅ 2. `README.md` 
 
-Copy this exactly 👇
 
 ```markdown
 # 🎓 Course Planner RAG Assistant
