@@ -7,15 +7,16 @@ with open("evaluation_queries.txt", "r") as f:
         if line.strip() and not line.startswith("#"):
             queries.append(line.strip())
 
-results = []
+print("📊 Running Evaluation...\n")
 
 for q in queries:
     print(f"\n🔍 Query: {q}")
-    
+
     context, _ = retrieve_context(q)
     answer = generate_answer(q, context)
-    
-    print(answer)
-    print("-" * 50)
 
-print("\n✅ Evaluation completed!")
+    print("\nResponse:\n")
+    print(answer)
+    print("\n" + "-"*50)
+
+print("\n✅ Evaluation Completed!")
