@@ -1,0 +1,18 @@
+Course: CS103 - Mathematical Foundations of Computing
+
+Description:
+Introduction to discrete mathematics, computability theory, and complexity theory. Focuses on understanding the theoretical limits of computing.
+
+Topics include:
+- Mathematical proof techniques
+- Propositional and first-order logic
+- Set theory and relations
+- Functions and cardinality
+- Basic graph theory
+- Models of computation
+
+Prerequisites:
+Not explicitly mentioned in this document.
+
+Notes:
+Focus on mathematical reasoning and proof writing.

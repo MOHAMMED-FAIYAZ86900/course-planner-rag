@@ -1,0 +1,19 @@
+Course: CS107 - Computer Organization and Systems
+
+Description:
+Introduction to the fundamental concepts of computer systems. Explores how computer systems execute programs and manipulate data, working from the C programming language down to the microprocessor.
+
+Topics include:
+- C programming language
+- Data representation
+- Machine-level code
+- Computer arithmetic
+- Code compilation
+- Memory organization and management
+- Performance evaluation and optimization
+
+Prerequisites:
+Not explicitly mentioned in this document.
+
+Notes:
+Students may not earn credit for both CS107 and CS107E.

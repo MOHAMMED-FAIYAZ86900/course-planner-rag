@@ -1,0 +1,21 @@
+Course: CS145 - Introduction to Big Data Systems
+
+Description:
+Introduction to database systems and large-scale data processing.
+
+Topics include:
+- Data models and schema design
+- Query processing and optimization
+- Transactions and concurrency control
+- Distributed and parallel systems
+- Data systems for analytics and machine learning
+
+Prerequisites:
+CS106B or CS106X
+AND CS103
+
+Soft Prerequisites:
+CS161 or CS111 (recommended)
+
+Notes:
+Requires understanding of memory, disks, and basic algorithms.

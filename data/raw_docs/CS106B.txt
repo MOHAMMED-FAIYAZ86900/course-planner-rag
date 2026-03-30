@@ -1,0 +1,19 @@
+Course: CS106B - Programming Abstractions
+
+Description:
+Covers abstraction and its relation to programming, including software engineering principles such as data abstraction and modularity.
+
+Topics include:
+- Object-oriented programming
+- Data structures: stacks, queues, sets
+- Recursion and recursive data structures (lists, trees, graphs)
+- Time and space complexity
+
+Language:
+C++
+
+Prerequisites:
+CS106A or equivalent
+
+Notes:
+Builds on foundational programming knowledge.

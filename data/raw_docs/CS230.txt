@@ -1,0 +1,22 @@
+Course: CS230 - Deep Learning
+
+Description:
+Introduction to deep learning, focusing on neural networks and practical applications.
+
+Topics include:
+- Neural networks
+- Convolutional Neural Networks (CNNs)
+- Recurrent Neural Networks (RNNs, LSTM)
+- Optimization techniques (Adam, Dropout, BatchNorm)
+- Initialization methods (Xavier, He)
+
+Applications:
+Healthcare, autonomous driving, NLP, music generation
+
+Prerequisites:
+- Python programming
+- Linear algebra
+- CS229 may be taken concurrently
+
+Notes:
+Includes hands-on projects and case studies.

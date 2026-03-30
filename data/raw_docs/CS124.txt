@@ -1,0 +1,22 @@
+Course: CS124 - From Languages to Information
+
+Description:
+Introduction to natural language processing and extracting meaning from text.
+
+Topics include:
+- Text processing and regex
+- Machine learning and neural networks
+- Transformers and language models
+- Information retrieval and recommender systems
+
+Applications:
+Chatbots, social networks, NLP systems
+
+Prerequisites:
+CS106B
+AND Python knowledge (CS106A level)
+AND CS109 (probability)
+AND CS107 (or concurrent)
+
+Notes:
+Covers both theory and real-world applications.

@@ -1,0 +1,13 @@
+Course: CS109 - Introduction to Probability for Computer Scientists
+
+Description:
+Topics include counting and combinatorics, random variables, conditional probability, independence, distributions, expectation, point estimation, and limit theorems.
+
+Applications:
+Applications of probability in computer science including machine learning and analysis of algorithms.
+
+Prerequisites:
+Not explicitly mentioned in this document.
+
+Notes:
+May be taken for 3 units by graduate students.

@@ -1,0 +1,21 @@
+Course: CS221 - Artificial Intelligence: Principles and Techniques
+
+Description:
+Focuses on foundational concepts of artificial intelligence, including decision-making under uncertainty and limited computation.
+
+Topics include:
+- Search and constraint satisfaction
+- Game playing
+- Markov decision processes
+- Graphical models
+- Machine learning
+- Logic
+
+Prerequisites:
+CS103 or CS103B/X
+AND CS106B or CS106X
+AND CS109
+AND CS161
+
+Notes:
+Strong background in algorithms, probability, and programming is recommended.

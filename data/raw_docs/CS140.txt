@@ -1,0 +1,21 @@
+Course: CS140 - Operating Systems and Systems Programming
+
+Description:
+Covers key concepts in computer systems through operating system design and implementation.
+
+Topics include:
+- Threads and scheduling
+- Processes and synchronization
+- Virtual memory and memory consistency
+- Multi-core architectures
+- File systems and I/O
+- Virtual machines
+
+Practical Component:
+Includes kernel programming projects using the Pintos operating system.
+
+Prerequisites:
+Not explicitly mentioned in this document.
+
+Notes:
+Should not be taken by students who have completed CS111 or CS112.

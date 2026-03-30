@@ -1,0 +1,17 @@
+Course: CS155 - Computer and Network Security
+
+Description:
+Introduction to principles of computer and network security.
+
+Topics include:
+- Network attacks and defenses
+- Operating system security
+- Application security (web, databases)
+- Malware and privacy
+- Mobile security
+
+Prerequisites:
+CS110
+
+Notes:
+Basic UNIX knowledge is recommended.

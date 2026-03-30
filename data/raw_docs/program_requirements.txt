@@ -1,0 +1,38 @@
+Program: Bachelor of Science in Computer Science
+
+Core Requirements:
+- CS106A - Programming Methodology
+- CS106B - Programming Abstractions
+- CS107 - Computer Organization and Systems
+- CS161 - Design and Analysis of Algorithms
+
+Theory Requirement:
+- CS103 - Mathematical Foundations of Computing
+
+Probability Requirement:
+- CS109 - Introduction to Probability for Computer Scientists
+
+Systems Requirement (choose one):
+- CS110 - Principles of Computer Systems
+OR
+- CS111 - Operating Systems Principles
+
+Electives:
+Students must complete at least 3 advanced Computer Science courses from the following:
+- CS221 (Artificial Intelligence)
+- CS229 (Machine Learning)
+- CS230 (Deep Learning)
+- CS231N (Computer Vision)
+- CS124 (NLP)
+- CS140 (Operating Systems)
+- CS144 (Networking)
+- CS145 (Databases)
+- CS148 (Graphics)
+- CS155 (Security)
+
+Total Units Requirement:
+- Students must complete a minimum of 180 units to graduate.
+
+Notes:
+- Students should satisfy prerequisites before enrolling in advanced courses.
+- Some courses may require instructor approval.

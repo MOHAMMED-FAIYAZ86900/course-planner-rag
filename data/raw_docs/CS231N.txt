@@ -1,0 +1,19 @@
+Course: CS231N - Deep Learning for Computer Vision
+
+Description:
+Focuses on deep learning techniques for computer vision tasks such as image classification and object detection.
+
+Topics include:
+- Neural network architectures
+- Training and optimization techniques
+- Visual recognition systems
+
+Applications:
+Image understanding, self-driving cars, medical imaging
+
+Prerequisites:
+- Strong proficiency in Python (NumPy)
+- Basic understanding of neural networks
+
+Notes:
+Emphasis on implementation and research-level understanding.

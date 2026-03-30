@@ -1,0 +1,20 @@
+Course: CS144 - Introduction to Computer Networking
+
+Description:
+Covers principles and structure of computer networks, focusing on the Internet.
+
+Topics include:
+- Packet switching and routing
+- Network layering
+- TCP and reliable communication
+- Flow and congestion control
+- Network addressing and Ethernet
+
+Practical Component:
+Programming assignments in C/C++ implementing TCP/IP components.
+
+Prerequisites:
+CS110
+
+Notes:
+Includes significant systems-level programming.

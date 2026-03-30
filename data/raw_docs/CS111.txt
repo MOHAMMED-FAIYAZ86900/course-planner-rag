@@ -1,0 +1,10 @@
+Course: CS111 - Operating Systems Principles
+
+Description:
+Explores core operating system concepts including concurrency, synchronization, scheduling, processes, virtual memory, I/O, file systems, and system protection.
+
+Prerequisites:
+CS107
+
+Notes:
+Can be used as a substitute for CS110 for requirement purposes.

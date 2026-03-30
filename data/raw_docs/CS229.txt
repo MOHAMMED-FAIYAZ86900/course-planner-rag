@@ -1,0 +1,21 @@
+Course: CS229 - Machine Learning
+
+Description:
+Covers statistical and computational foundations of machine learning.
+
+Topics include:
+- Regression (linear and non-linear)
+- Classification and clustering
+- Support vector machines and kernel methods
+- Deep learning basics
+- Dimensionality reduction (PCA, ICA)
+- Reinforcement learning
+- Probabilistic models and EM algorithm
+
+Prerequisites:
+- Programming skills equivalent to CS106A/CS106B/CS106X
+- Probability knowledge equivalent to CS109 or STATS116
+- Linear algebra and multivariable calculus (e.g., MATH51)
+
+Notes:
+Strong mathematical background is required.

@@ -1,0 +1,17 @@
+Course: CS148 - Introduction to Computer Graphics and Imaging
+
+Description:
+Introduction to computer graphics, focusing on generating synthetic images and understanding visual systems.
+
+Topics include:
+- Geometry (triangles, normals)
+- Texture mapping and shading
+- Light and color models
+- Rendering techniques
+- Ray tracing and image generation
+
+Prerequisites:
+Not explicitly mentioned in this document.
+
+Notes:
+Includes practical tools such as Blender and rendering pipelines.

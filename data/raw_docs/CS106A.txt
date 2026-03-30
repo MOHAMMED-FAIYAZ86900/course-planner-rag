@@ -1,0 +1,15 @@
+Course: CS106A - Programming Methodology
+
+Description:
+Introduction to the engineering of computer applications emphasizing modern software engineering principles such as program design, decomposition, encapsulation, abstraction, and testing.
+
+Focus:
+- Good programming style
+- Built-in language features
+- Python programming language
+
+Prerequisites:
+None (no prior programming experience required)
+
+Notes:
+Introductory course for beginners.

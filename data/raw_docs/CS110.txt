@@ -1,0 +1,17 @@
+Course: CS110 - Principles of Computer Systems
+
+Description:
+Focuses on engineering of computer software and hardware systems.
+
+Topics include:
+- Modularity and system design
+- Client-server architecture
+- Virtual memory and threading
+- Networking concepts
+- Coordination of parallel systems
+
+Prerequisites:
+CS107
+
+Notes:
+Strong systems programming foundation.

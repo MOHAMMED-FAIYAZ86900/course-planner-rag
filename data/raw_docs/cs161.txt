@@ -1,0 +1,21 @@
+Course: CS161 - Design and Analysis of Algorithms
+
+Description:
+Covers worst and average case analysis, recurrences, and asymptotics. Includes efficient algorithms for sorting, searching, and selection.
+
+Topics include:
+- Data structures: binary search trees, heaps, hash tables
+- Algorithm design: divide-and-conquer, dynamic programming, greedy algorithms
+- Amortized analysis and randomization
+- Graph algorithms: minimum spanning tree, connected components, topological sort, shortest paths
+
+Additional Topics:
+Network flow, string searching (may be included)
+
+Prerequisites:
+CS106B or CS106X
+AND CS103 or CS103B
+AND CS109 or STATS 116
+
+Notes:
+Prerequisites include multiple “either/or” conditions that must be satisfied.

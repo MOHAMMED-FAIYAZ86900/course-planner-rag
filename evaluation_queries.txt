@@ -1,0 +1,32 @@
+# 1–10: Prerequisite checks
+Can I take CS161 if I completed CS106B and CS103?
+Can I take CS161 if I only completed CS106A?
+Can I take CS221 without CS161?
+Can I take CS229 without CS109?
+Can I take CS124 without CS107?
+Can I take CS143 with CS103 but no CS107?
+Can I take CS110 without CS107?
+Can I take CS145 with CS106B and CS103?
+Can I take CS155 without CS110?
+Can I take CS230 without CS229?
+
+# 11–15: Chain reasoning
+What do I need before taking CS221?
+What do I need before CS229?
+List prerequisites for CS124
+What courses are required before CS161?
+What is the prerequisite chain for AI courses?
+
+# 16–20: Program requirements
+What are core courses for CS degree?
+How many electives are required?
+What is the total unit requirement?
+Which courses satisfy systems requirement?
+What are theory requirements?
+
+# 21–25: Not in docs (must abstain)
+Is CS161 offered in Spring?
+Who teaches CS229 this year?
+What is the class timing for CS107?
+Is CS221 available online?
+What is the difficulty level of CS161?

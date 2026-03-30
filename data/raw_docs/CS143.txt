@@ -1,0 +1,18 @@
+Course: CS143 - Compilers
+
+Description:
+Covers design and implementation of compilers and interpreters.
+
+Topics include:
+- Lexical analysis and parsing
+- Type systems and semantic analysis
+- Intermediate representations
+- Runtime environments
+- Code generation and optimization
+
+Prerequisites:
+CS103 or CS103B
+AND CS107 (or equivalent)
+
+Notes:
+Includes building a compiler for an object-oriented language.
