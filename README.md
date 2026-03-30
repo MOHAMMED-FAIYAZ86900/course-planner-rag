@@ -210,14 +210,4 @@ AI & ML Student, RV College of Engineering
 
 ---
 
-## 📌 Submission
-
-* GitHub Repository ✔
-* Report PDF ✔
-* Evaluation Results ✔
-* (Optional) Demo ✔
-
-```
-
----
 
